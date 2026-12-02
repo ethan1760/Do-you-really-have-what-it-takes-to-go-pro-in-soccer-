@@ -7,7 +7,15 @@
 <title>The Complete Footballer</title>
 
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   background: #0b1017;
@@ -26,7 +34,11 @@ header {
   gap: 15px;
 }
 
-.logo { color: #b5f36a; font-weight: bold; font-size: 21px; }
+.logo {
+  color: #b5f36a;
+  font-weight: bold;
+  font-size: 21px;
+}
 
 nav a {
   color: white;
@@ -35,7 +47,9 @@ nav a {
   font-size: 14px;
 }
 
-nav a:hover { color: #b5f36a; }
+nav a:hover {
+  color: #b5f36a;
+}
 
 .hero {
   padding: 110px 8%;
@@ -43,9 +57,20 @@ nav a:hover { color: #b5f36a; }
   background: linear-gradient(90deg, #0b1017, #152d27);
 }
 
-.hero h1 { font-size: clamp(38px, 7vw, 70px); line-height: 1.15; }
-.hero span { color: #b5f36a; }
-.hero p { color: #c3c9d0; margin: 20px auto; max-width: 650px; }
+.hero h1 {
+  font-size: clamp(38px, 7vw, 70px);
+  line-height: 1.15;
+}
+
+.hero span {
+  color: #b5f36a;
+}
+
+.hero p {
+  color: #c3c9d0;
+  margin: 20px auto;
+  max-width: 650px;
+}
 
 .btn {
   display: inline-block;
@@ -58,7 +83,9 @@ nav a:hover { color: #b5f36a; }
   margin-top: 15px;
 }
 
-section { padding: 75px 8%; }
+section {
+  padding: 75px 8%;
+}
 
 h2 {
   font-size: 34px;
@@ -66,7 +93,10 @@ h2 {
   color: #b5f36a;
 }
 
-.intro { color: #c3c9d0; margin-bottom: 30px; }
+.intro {
+  color: #c3c9d0;
+  margin-bottom: 30px;
+}
 
 .grid {
   display: grid;
@@ -81,10 +111,18 @@ h2 {
   border-radius: 9px;
 }
 
-.card h3 { color: #b5f36a; margin-bottom: 12px; }
-.card p, li { color: #c3c9d0; }
+.card h3 {
+  color: #b5f36a;
+  margin-bottom: 12px;
+}
 
-ul { padding-left: 20px; }
+.card p, li {
+  color: #c3c9d0;
+}
+
+ul {
+  padding-left: 20px;
+}
 
 .program {
   background: #111c29;
@@ -98,7 +136,9 @@ ul { padding-left: 20px; }
   border-bottom: 1px solid #33404e;
 }
 
-.day strong { color: #b5f36a; }
+.day strong {
+  color: #b5f36a;
+}
 
 form {
   max-width: 650px;
@@ -108,7 +148,10 @@ form {
   border-radius: 10px;
 }
 
-label { display: block; margin-top: 17px; }
+label {
+  display: block;
+  margin-top: 17px;
+}
 
 input, select, textarea {
   width: 100%;
@@ -120,7 +163,9 @@ input, select, textarea {
   border-radius: 5px;
 }
 
-textarea { min-height: 100px; }
+textarea {
+  min-height: 100px;
+}
 
 button {
   width: 100%;
@@ -133,6 +178,10 @@ button {
   border-radius: 5px;
 }
 
+button:hover, .btn:hover {
+  background: #9bd94f;
+}
+
 footer {
   background: #111c29;
   padding: 30px;
@@ -141,18 +190,33 @@ footer {
 }
 
 @media(max-width:600px) {
-  header { justify-content: center; }
-  nav { text-align: center; }
-  nav a { display: inline-block; margin: 5px; }
-  .day { flex-direction: column; }
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .day {
+    flex-direction: column;
+  }
 }
 </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <header>
   <div class="logo">THE COMPLETE FOOTBALLER</div>
+
   <nav>
     <a href="#work">WORK</a>
     <a href="#talent">TALENT</a>
@@ -163,165 +227,284 @@ footer {
   </nav>
 </header>
 
+<!-- HOMEPAGE -->
+
 <div class="hero">
   <h1>BECOME MORE THAN <span>A PLAYER.</span></h1>
+
   <p>
     Talent gets you noticed. Work ethic keeps you improving.
     Football intelligence makes you different.
     Start building the complete footballer.
   </p>
+
   <a href="#program" class="btn">START DEVELOPING</a>
 </div>
 
+<!-- WORK -->
+
 <section id="work">
   <h2>01. THE WORK</h2>
+
   <p class="intro">
     What separates good players from great players?
     Consistent work when nobody is watching.
   </p>
+
   <div class="grid">
+
     <div class="card">
       <h3>Consistency</h3>
-      <p>Improve every day through purposeful practice and disciplined habits.</p>
+      <p>
+        Improve every day through purposeful practice
+        and disciplined habits.
+      </p>
     </div>
+
     <div class="card">
       <h3>Discipline</h3>
-      <p>Stay committed even when motivation disappears.</p>
+      <p>
+        Stay committed even when motivation disappears.
+      </p>
     </div>
+
     <div class="card">
       <h3>Weak Foot</h3>
-      <p>Develop both feet so defenders cannot predict your next move.</p>
+      <p>
+        Develop both feet so defenders cannot predict
+        your next move.
+      </p>
     </div>
+
     <div class="card">
       <h3>Recovery</h3>
-      <p>Sleep, nutrition and recovery are part of becoming a better athlete.</p>
+      <p>
+        Sleep, nutrition and recovery are part of
+        becoming a better athlete.
+      </p>
     </div>
+
   </div>
 </section>
+
+<!-- TALENT -->
 
 <section id="talent">
   <h2>02. DEVELOP YOUR TALENT</h2>
+
   <p class="intro">
-    Technical ability is built through repetition, quality and confidence.
+    Technical ability is built through repetition,
+    quality and confidence.
   </p>
+
   <div class="grid">
+
     <div class="card">
       <h3>Ball Mastery</h3>
-      <p>Close control, touches, turns and comfort with the ball.</p>
+      <p>
+        Close control, touches, turns and comfort with the ball.
+      </p>
     </div>
+
     <div class="card">
       <h3>Dribbling</h3>
-      <p>Beat defenders using changes of direction, speed and deception.</p>
+      <p>
+        Beat defenders using changes of direction,
+        speed and deception.
+      </p>
     </div>
+
     <div class="card">
       <h3>Passing</h3>
-      <p>Improve accuracy, weight of pass and receiving under pressure.</p>
+      <p>
+        Improve accuracy, weight of pass and receiving
+        under pressure.
+      </p>
     </div>
+
     <div class="card">
       <h3>Finishing</h3>
-      <p>Develop composure, shooting technique and different finishing styles.</p>
+      <p>
+        Develop composure, shooting technique and
+        different finishing styles.
+      </p>
     </div>
+
   </div>
 </section>
+
+<!-- FIRST IMPRESSIONS -->
 
 <section id="impressions">
   <h2>03. FIRST IMPRESSIONS</h2>
+
   <p class="intro">
-    Your attitude and behavior communicate before you even touch the ball.
+    Your attitude and behavior communicate before
+    you even touch the ball.
   </p>
+
   <div class="grid">
+
     <div class="card">
       <h3>Body Language</h3>
-      <p>Stand tall, stay composed and demonstrate confidence.</p>
+      <p>
+        Stand tall, stay composed and demonstrate confidence.
+      </p>
     </div>
+
     <div class="card">
       <h3>Communication</h3>
-      <p>Talk to teammates, ask questions and communicate clearly.</p>
+      <p>
+        Talk to teammates, ask questions and communicate clearly.
+      </p>
     </div>
+
     <div class="card">
       <h3>Preparation</h3>
-      <p>Arrive ready, warm up properly and take every session seriously.</p>
+      <p>
+        Arrive ready, warm up properly and take every
+        session seriously.
+      </p>
     </div>
+
   </div>
 </section>
 
+<!-- OFF THE BALL -->
+
 <section id="offball">
   <h2>04. OFF THE BALL</h2>
+
   <p class="intro">
     Football is not just about what you do with the ball.
     The best players understand what happens before they receive it.
   </p>
+
   <div class="grid">
+
     <div class="card">
       <h3>Scanning</h3>
-      <p>Look over your shoulders before receiving. Know where pressure and space are.</p>
+      <p>
+        Look over your shoulders before receiving.
+        Know where pressure and space are.
+      </p>
     </div>
+
     <div class="card">
       <h3>Movement</h3>
-      <p>Create passing options, make runs and move defenders out of position.</p>
+      <p>
+        Create passing options, make runs and move
+        defenders out of position.
+      </p>
     </div>
+
     <div class="card">
       <h3>Positioning</h3>
-      <p>Understand where you need to be depending on the ball and your teammates.</p>
+      <p>
+        Understand where you need to be depending
+        on the ball and your teammates.
+      </p>
     </div>
+
     <div class="card">
       <h3>Anticipation</h3>
-      <p>Read the game and recognize opportunities before they happen.</p>
+      <p>
+        Read the game and recognize opportunities
+        before they happen.
+      </p>
     </div>
+
   </div>
 </section>
+
+<!-- WEEKLY DEVELOPMENT PROGRAM -->
 
 <section class="program" id="program">
+
   <h2>05. THE DEVELOPMENT PROGRAM</h2>
+
   <p class="intro">
-    An example weekly structure. Adjust the workload to your age,
-    ability, recovery and team schedule.
+    An example weekly structure. Adjust the workload
+    to your age, ability, recovery and team schedule.
   </p>
 
   <div class="day">
-    <strong>MONDAY</strong><span>Ball mastery and first touch</span>
+    <strong>MONDAY</strong>
+    <span>Ball mastery and first touch</span>
   </div>
+
   <div class="day">
-    <strong>TUESDAY</strong><span>Speed, agility and finishing</span>
+    <strong>TUESDAY</strong>
+    <span>Speed, agility and finishing</span>
   </div>
+
   <div class="day">
-    <strong>WEDNESDAY</strong><span>Passing, scanning and positioning</span>
+    <strong>WEDNESDAY</strong>
+    <span>Passing, scanning and positioning</span>
   </div>
+
   <div class="day">
-    <strong>THURSDAY</strong><span>1v1 ability and weak foot</span>
+    <strong>THURSDAY</strong>
+    <span>1v1 ability and weak foot</span>
   </div>
+
   <div class="day">
-    <strong>FRIDAY</strong><span>Shooting and game situations</span>
+    <strong>FRIDAY</strong>
+    <span>Shooting and game situations</span>
   </div>
+
   <div class="day">
-    <strong>SATURDAY</strong><span>Match play and decision-making</span>
+    <strong>SATURDAY</strong>
+    <span>Match play and decision-making</span>
   </div>
+
   <div class="day">
-    <strong>SUNDAY</strong><span>Recovery and reflection</span>
+    <strong>SUNDAY</strong>
+    <span>Recovery and reflection</span>
   </div>
+
 </section>
 
+<!-- PLAYER QUESTIONNAIRE -->
+
 <section id="plan">
-  <h2 style="text-align:center">06. GET YOUR PERSONALIZED PLAN</h2>
+
+  <h2 style="text-align:center">
+    06. GET YOUR PERSONALIZED PLAN
+  </h2>
+
   <p class="intro" style="text-align:center">
-    Every player is different. Tell us about yourself and
-    what you want to accomplish.
+    Every player is different. Tell us about yourself
+    and what you want to accomplish.
   </p>
 
-  <!-- Connect a form service before publishing -->
-
-  <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+  <form action="https://formspree.io/f/xbgonyqz"
+        method="POST">
 
     <label>Your name</label>
-    <input name="name" required placeholder="Your name">
+    <input
+      type="text"
+      name="name"
+      required
+      placeholder="Your name">
 
     <label>Email address</label>
-    <input type="email" name="email" required placeholder="Your email">
+    <input
+      type="email"
+      name="email"
+      required
+      placeholder="Your email">
 
     <label>Age</label>
-    <input type="number" name="age" min="5" max="100" required>
+    <input
+      type="number"
+      name="age"
+      min="5"
+      max="100"
+      required>
 
     <label>Position</label>
+
     <select name="position" required>
       <option value="">Choose your position</option>
       <option>Striker</option>
@@ -335,6 +518,7 @@ footer {
     </select>
 
     <label>Current playing level</label>
+
     <select name="level" required>
       <option value="">Choose your level</option>
       <option>Beginner</option>
@@ -345,15 +529,33 @@ footer {
     </select>
 
     <label>What are your biggest strengths?</label>
-    <textarea name="strengths" required placeholder="Tell us what you are good at..."></textarea>
+
+    <textarea
+      name="strengths"
+      required
+      placeholder="Tell us what you are good at...">
+    </textarea>
 
     <label>What are your biggest weaknesses?</label>
-    <textarea name="weaknesses" required placeholder="What do you struggle with?"></textarea>
+
+    <textarea
+      name="weaknesses"
+      required
+      placeholder="What do you struggle with?">
+    </textarea>
 
     <label>What do you want to improve most?</label>
-    <textarea name="goals" required placeholder="Describe your goals..."></textarea>
 
-    <label>How many days per week can you train individually?</label>
+    <textarea
+      name="goals"
+      required
+      placeholder="Describe your goals...">
+    </textarea>
+
+    <label>
+      How many days per week can you train individually?
+    </label>
+
     <select name="training_days" required>
       <option value="">Choose</option>
       <option>1-2 days</option>
@@ -362,23 +564,43 @@ footer {
       <option>7 days (including recovery)</option>
     </select>
 
-    <label>How much time can you dedicate per day?</label>
+    <label>
+      How much time can you dedicate per day?
+    </label>
+
     <select name="training_time" required>
       <option value="">Choose</option>
       <option>15-30 minutes</option>
       <option>30-45 minutes</option>
       <option>45-60 minutes</option>
       <option>60-90 minutes</option>
+      <option>2 hours</option>
     </select>
 
-    <button type="submit">SUBMIT MY PLAYER PROFILE</button>
+    <input
+      type="hidden"
+      name="_subject"
+      value="New Complete Footballer Training Plan Request">
+
+    <button type="submit">
+      SUBMIT MY PLAYER PROFILE
+    </button>
 
   </form>
+
 </section>
 
+<!-- FOOTER -->
+
 <footer>
-  <p>THE COMPLETE FOOTBALLER</p>
-  <p>Talent is a starting point. Development is a decision.</p>
+
+  <p><strong>THE COMPLETE FOOTBALLER</strong></p>
+
+  <p>
+    Talent is a starting point.
+    Development is a decision.
+  </p>
+
 </footer>
 
 </body>
